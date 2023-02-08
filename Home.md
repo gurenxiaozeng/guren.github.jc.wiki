@@ -1,7 +1,5 @@
 <title>Mercedes-Benz 2.0</title>
 
-<h1>最后修改日期2023/01/16</h1>
-<h1>把Car.zip数据包解压至C:\ProgramData\</h1>
 
 <!-- engineer -->
   <table align="center" border="1" cellspacing="10">
